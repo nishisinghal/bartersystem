@@ -1,9 +1,9 @@
 services:
   - type: web
     name: barter-backend
-    env: docker
+    runtime: docker
     plan: free
-    repo: https://github.com/VviratT/BarterSkills
+    repo: https://github.com/nishisinghal/bartersystem
     branch: main
     dockerfilePath: BarterSkillsBackend/Dockerfile
     envVars:
@@ -43,14 +43,13 @@ services:
         sync: false
       - key: FRONTEND_URL
         sync: false
-      - key: PORT
-        sync: false
+
 
   - type: web
     name: barter-python
-    env: docker
+    runtime: docker
     plan: free
-    repo: https://github.com/VviratT/BarterSkills
+    repo: https://github.com/nishisinghal/bartersystem
     branch: main
     dockerfilePath: BarterSkillsBackend/Dockerfile.python
     envVars:
